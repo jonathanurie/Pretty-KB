@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Knowledge Draft" language="en" table="x_0236_kb_wizard_knowledge_draft">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Knowledge Draft</label>
+            <language>en</language>
+            <name>x_0236_kb_wizard_knowledge_draft</name>
+            <plural>Knowledge Drafts</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 19:10:45</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Knowledge Draft</sys_name>
+            <sys_package display_value="KB Wizard" source="x_0236_kb_wizard">0f29d87dc333221027041c84e40131f9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="KB Wizard">0f29d87dc333221027041c84e40131f9</sys_scope>
+            <sys_update_name>sys_documentation_x_0236_kb_wizard_knowledge_draft__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 19:10:45</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
