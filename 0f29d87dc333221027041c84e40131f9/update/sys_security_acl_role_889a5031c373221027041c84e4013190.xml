@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 19:10:52</sys_created_on>
+        <sys_id>889a5031c373221027041c84e4013190</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_0236_kb_wizard_knowledge_draft.x_0236_kb_wizard.kbd_admin</sys_name>
+        <sys_package display_value="KB Wizard" source="x_0236_kb_wizard">0f29d87dc333221027041c84e40131f9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="KB Wizard">0f29d87dc333221027041c84e40131f9</sys_scope>
+        <sys_security_acl display_value="x_0236_kb_wizard_knowledge_draft">489a5031c373221027041c84e401318d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_889a5031c373221027041c84e4013190</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:10:52</sys_updated_on>
+        <sys_user_role display_value="x_0236_kb_wizard.kbd_admin" name="x_0236_kb_wizard.kbd_admin">7f8a5031c373221027041c84e401316f</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

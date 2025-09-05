@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Manage Everything</description>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_0236_kb_wizard.kbd_admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>kbd_admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 19:10:51</sys_created_on>
+        <sys_id>7f8a5031c373221027041c84e401316f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_0236_kb_wizard.kbd_admin</sys_name>
+        <sys_package display_value="KB Wizard" source="x_0236_kb_wizard">0f29d87dc333221027041c84e40131f9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="KB Wizard">0f29d87dc333221027041c84e40131f9</sys_scope>
+        <sys_update_name>sys_user_role_7f8a5031c373221027041c84e401316f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 19:10:51</sys_updated_on>
+    </sys_user_role>
+</record_update>
